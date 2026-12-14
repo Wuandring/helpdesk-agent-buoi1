@@ -1,0 +1,74 @@
+[
+  {
+    "sku": "KB-KEYCHRON-K2",
+    "name": "Bàn phím cơ Keychron K2 Pro",
+    "category": "Bàn phím cơ",
+    "price_vnd": 2490000,
+    "stock_qty": 14,
+    "warehouse": "Kho TP.HCM",
+    "restock_date": null
+  },
+  {
+    "sku": "MS-LOGI-MX3S",
+    "name": "Chuột không dây Logitech MX Master 3S",
+    "category": "Chuột không dây",
+    "price_vnd": 2290000,
+    "stock_qty": 8,
+    "warehouse": "Kho TP.HCM",
+    "restock_date": null
+  },
+  {
+    "sku": "HD-SONY-XM5",
+    "name": "Tai nghe chống ồn Sony WH-1000XM5",
+    "category": "Tai nghe",
+    "price_vnd": 7990000,
+    "stock_qty": 0,
+    "warehouse": "Kho TP.HCM",
+    "restock_date": "2026-12-20"
+  },
+  {
+    "sku": "HUB-ANKER-7IN1",
+    "name": "Hub USB-C Anker 7-in-1 PowerExpand",
+    "category": "Hub & Cáp",
+    "price_vnd": 890000,
+    "stock_qty": 25,
+    "warehouse": "Kho TP.HCM",
+    "restock_date": null
+  },
+  {
+    "sku": "MON-DELL-U2723",
+    "name": "Màn hình Dell UltraSharp U2723QE 27 inch 4K",
+    "category": "Màn hình",
+    "price_vnd": 13490000,
+    "stock_qty": 3,
+    "warehouse": "Kho Hà Nội",
+    "restock_date": null
+  },
+  {
+    "sku": "KB-AKKO-5075B",
+    "name": "Bàn phím cơ Akko 5075B Plus",
+    "category": "Bàn phím cơ",
+    "price_vnd": 1890000,
+    "stock_qty": 11,
+    "warehouse": "Kho TP.HCM",
+    "restock_date": null
+  },
+  {
+    "sku": "MS-RAZER-DA3",
+    "name": "Chuột gaming Razer DeathAdder V3 Pro",
+    "category": "Chuột không dây",
+    "price_vnd": 3190000,
+    "stock_qty": 5,
+    "warehouse": "Kho TP.HCM",
+    "restock_date": null
+  },
+  {
+    "sku": "CHG-UGREEN-100W",
+    "name": "Củ sạc nhanh Ugreen Nexode 100W GaN",
+    "category": "Hub & Cáp",
+    "price_vnd": 1150000,
+    "stock_qty": 0,
+    "warehouse": "Kho TP.HCM",
+    "restock_date": "2026-12-18"
+  }
+]

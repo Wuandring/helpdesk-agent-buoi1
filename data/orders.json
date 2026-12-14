@@ -1,0 +1,80 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "customer_name": "Nguyễn Minh Anh",
+    "phone": "0901234567",
+    "sku": "KB-KEYCHRON-K2",
+    "product_name": "Bàn phím cơ Keychron K2 Pro",
+    "quantity": 1,
+    "total_vnd": 2490000,
+    "status": "Đang giao hàng",
+    "tracking_code": "GHN-882910",
+    "estimated_delivery": "2026-12-15",
+    "note": "Đơn đã qua kho phân loại TP.HCM"
+  },
+  {
+    "order_id": "ORD-1002",
+    "customer_name": "Trần Quốc Bảo",
+    "phone": "0912345678",
+    "sku": "MS-LOGI-MX3S",
+    "product_name": "Chuột không dây Logitech MX Master 3S",
+    "quantity": 1,
+    "total_vnd": 2290000,
+    "status": "Chờ lấy hàng",
+    "tracking_code": "GHTK-441092",
+    "estimated_delivery": "2026-12-16",
+    "note": "Đã đóng gói, chờ đơn vị vận chuyển đến lấy"
+  },
+  {
+    "order_id": "ORD-1003",
+    "customer_name": "Lê Thảo Vy",
+    "phone": "0987654321",
+    "sku": "HD-SONY-XM5",
+    "product_name": "Tai nghe chống ồn Sony WH-1000XM5",
+    "quantity": 1,
+    "total_vnd": 7990000,
+    "status": "Đã giao thành công",
+    "tracking_code": "VNPOST-553201",
+    "estimated_delivery": "2026-12-10",
+    "note": "Khách đã ký nhận"
+  },
+  {
+    "order_id": "ORD-1004",
+    "customer_name": "Phạm Gia Huy",
+    "phone": "0909888777",
+    "sku": "HUB-ANKER-7IN1",
+    "product_name": "Hub USB-C Anker 7-in-1 PowerExpand",
+    "quantity": 1,
+    "total_vnd": 890000,
+    "status": "Đã hủy",
+    "tracking_code": null,
+    "estimated_delivery": null,
+    "note": "Khách đổi ý trước khi đóng gói"
+  },
+  {
+    "order_id": "ORD-1005",
+    "customer_name": "Trần Quốc Bảo",
+    "phone": "0912345678",
+    "sku": "MON-DELL-U2723",
+    "product_name": "Màn hình Dell UltraSharp U2723QE 27 inch 4K",
+    "quantity": 1,
+    "total_vnd": 13490000,
+    "status": "Đang giao hàng",
+    "tracking_code": "GHN-990123",
+    "estimated_delivery": "2026-12-14",
+    "note": "Shipper đang liên hệ giao trong hôm nay"
+  },
+  {
+    "order_id": "ORD-1006",
+    "customer_name": "Đặng Hoàng Nam",
+    "phone": "0933444555",
+    "sku": "KB-AKKO-5075B",
+    "product_name": "Bàn phím cơ Akko 5075B Plus",
+    "quantity": 1,
+    "total_vnd": 1890000,
+    "status": "Chờ xác nhận",
+    "tracking_code": null,
+    "estimated_delivery": "2026-12-17",
+    "note": "Đang chờ xác nhận địa chỉ giao hàng"
+  }
+]
