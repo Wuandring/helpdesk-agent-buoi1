@@ -1,0 +1,81 @@
+LAB BUỔI 1 · HELPDESK AGENT TỐI THIỂU (TECHGEAR VN)
+Model: Qwen-27B | Base URL: https://api-fit.hcmus.edu.vn/v1
+Max steps: 6 | Loop threshold: 2
+
+============================================================
+CÂU HỎI 1: Chào shop, kiểm tra giúp mình tình trạng đơn hàng ORD-1001 với ạ.
+------------------------------------------------------------
+[1] Phân loại ý định (Pydantic): {"intent":"order_lookup","order_id":"ORD-1001","phone":null,"product_query":null,"confidence":1.0}
+[2] Ngân sách bước: 2/6 bước | Trạng thái dừng: completed
+[3] Bộ phát hiện lặp: Không phát hiện lặp
+[4] Nhật ký gọi tool (1 lượt):
+    - Bước 1: lookup_order({"order_id": "ORD-1001"})
+      Kết quả JSON: {"found": true, "count": 1, "orders": [{"order_id": "ORD-1001", "customer_name": "Nguyễn Minh Anh", "phone": "0901234567", "sku": "KB-KEYCHRON-K2", "product_name": "Bàn phím cơ Keychron K2 Pro", "quantity": 1, "total_vnd": 2490000, "status": "Đang giao hàng", "tracking_code": "GHN-882910", "estimated_delivery": "2026-12-15", "note": "Đơn đã qua kho phân loại TP.HCM"}]}
+[5] Trả lời của Agent:
+Chào bạn Minh Anh, đơn hàng **ORD-1001** của bạn đang có thông tin như sau:
+
+- **Sản phẩm:** Bàn phím cơ Keychron K2 Pro (x1)
+- **Tổng tiền:** 2.490.000 VNĐ
+- **Trạng thái:** Đang giao hàng
+- **Mã vận chuyển:** GHN-882910
+- **Dự kiến giao:** 15/12/2026
+- **Ghi chú:** Đơn đã qua kho phân loại TP.HCM
+
+Bạn cần hỗ trợ thêm gì không ạ?
+
+============================================================
+CÂU HỎI 2: Shop ơi bên mình còn bàn phím cơ Keychron K2 và chuột Logitech MX Master 3S không, giá bao nhiêu?
+------------------------------------------------------------
+[1] Phân loại ý định (Pydantic): {"intent":"inventory_check","order_id":null,"phone":null,"product_query":"bàn phím cơ Keychron K2, chuột Logitech MX Master 3S","confidence":0.98}
+[2] Ngân sách bước: 2/6 bước | Trạng thái dừng: completed
+[3] Bộ phát hiện lặp: Không phát hiện lặp
+[4] Nhật ký gọi tool (2 lượt):
+    - Bước 1: check_inventory({"query": "Keychron K2"})
+      Kết quả JSON: {"found": true, "count": 1, "items": [{"sku": "KB-KEYCHRON-K2", "name": "Bàn phím cơ Keychron K2 Pro", "category": "Bàn phím cơ", "price_vnd": 2490000, "stock_qty": 14, "warehouse": "Kho TP.HCM", "restock_date": null, "in_stock": true, "status": "Còn hàng"}]}
+    - Bước 1: check_inventory({"query": "Logitech MX Master 3S"})
+      Kết quả JSON: {"found": true, "count": 1, "items": [{"sku": "MS-LOGI-MX3S", "name": "Chuột không dây Logitech MX Master 3S", "category": "Chuột không dây", "price_vnd": 2290000, "stock_qty": 8, "warehouse": "Kho TP.HCM", "restock_date": null, "in_stock": true, "status": "Còn hàng"}]}
+[5] Trả lời của Agent:
+Dạ, cả hai sản phẩm đều **còn hàng** tại kho TP.HCM ạ:
+
+1. **Bàn phím cơ Keychron K2 Pro** (SKU: KB-KEYCHRON-K2)
+   - Giá: **2.490.000đ**
+   - Tồn kho: 14 sản phẩm
+
+2. **Chuột không dây Logitech MX Master 3S** (SKU: MS-LOGI-MX3S)
+   - Giá: **2.290.000đ**
+   - Tồn kho: 8 sản phẩm
+
+Anh/chị có muốn đặt hàng hoặc cần tư vấn thêm không ạ?
+
+============================================================
+CÂU HỎI 3: Mình quên mã đơn rồi, số điện thoại của mình là 0912 345 678. Kiểm tra giúp mình các đơn hàng đang ở đâu và xem tai nghe Sony WH-1000XM5 còn hàng không nhé.
+------------------------------------------------------------
+[1] Phân loại ý định (Pydantic): {"intent":"order_lookup","order_id":null,"phone":"0912345678","product_query":"Sony WH-1000XM5","confidence":0.95}
+[2] Ngân sách bước: 2/6 bước | Trạng thái dừng: completed
+[3] Bộ phát hiện lặp: Không phát hiện lặp
+[4] Nhật ký gọi tool (2 lượt):
+    - Bước 1: lookup_order({"phone": "0912345678"})
+      Kết quả JSON: {"found": true, "count": 2, "orders": [{"order_id": "ORD-1002", "customer_name": "Trần Quốc Bảo", "phone": "0912345678", "sku": "MS-LOGI-MX3S", "product_name": "Chuột không dây Logitech MX Master 3S", "quantity": 1, "total_vnd": 2290000, "status": "Chờ lấy hàng", "tracking_code": "GHTK-441092", "estimated_delivery": "2026-12-16", "note": "Đã đóng gói, chờ đơn vị vận chuyển đến lấy"}, {"order_id": "ORD-1005", "customer_name": "Trần Quốc Bảo", "phone": "0912345678", "sku": "MON-DELL-U2723", "product_name": "Màn hình Dell UltraSharp U2723QE 27 inch 4K", "quantity": 1, "total_vnd": 13490000, "status": "Đang giao hàng", "tracking_code": "GHN-990123", "estimated_delivery": "2026-12-14", "note": "Shipper đang liên hệ giao trong hôm nay"}]}
+    - Bước 1: check_inventory({"query": "Sony WH-1000XM5"})
+      Kết quả JSON: {"found": true, "count": 1, "items": [{"sku": "HD-SONY-XM5", "name": "Tai nghe chống ồn Sony WH-1000XM5", "category": "Tai nghe", "price_vnd": 7990000, "stock_qty": 0, "warehouse": "Kho TP.HCM", "restock_date": "2026-12-20", "in_stock": false, "status": "Hết hàng"}]}
+[5] Trả lời của Agent:
+Chào anh/chị Trần Quốc Bảo, em đã kiểm tra giúp anh/chị như sau:
+
+**📦 Các đơn hàng của anh/chị (SĐT 0912 345 678):**
+
+1. **Đơn ORD-1002** – Chuột không dây Logitech MX Master 3S (2.290.000đ)
+   - Trạng thái: **Chờ lấy hàng** (đã đóng gói, chờ đơn vị vận chuyển đến lấy)
+   - Mã vận chuyển: GHTK-441092
+   - Dự kiến giao: 16/12/2026
+
+2. **Đơn ORD-1005** – Màn hình Dell UltraSharp U2723QE 27" 4K (13.490.000đ)
+   - Trạng thái: **Đang giao hàng** (shipper đang liên hệ giao trong hôm nay)
+   - Mã vận chuyển: GHK-990123
+   - Dự kiến giao: 14/12/2026
+
+**🎧 Tai nghe Sony WH-1000XM5:**
+- Hiện **hết hàng** tại kho TP.HCM.
+- Giá bán: 7.990.000đ
+- Dự kiến nhập lại: **20/12/2026**
+
+Anh/chị có muốn em hỗ trợ thêm gì không ạ? (Ví dụ: đặt lịch thông báo khi hàng về, hoặc kiểm tra đơn hàng khác...)
